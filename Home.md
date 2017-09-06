@@ -2,3 +2,6 @@ Welcome to the HomeyScript wiki!
 
 # Examples
 Homeyscript ships with a few default example scripts. These can be found [here](https://github.com/athombv/com.athom.homeyscript/tree/master/examples)
+
+## Fetch examples
+* [kanikeenkortebroekaan.js](./example:-kanikeenkortebroekaan.js)
