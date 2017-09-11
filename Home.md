@@ -6,3 +6,5 @@ Homeyscript ships with a few default example scripts. These can be found [here](
 ## Fetch examples
 * [kanikeenkortebroekaan.js](./example:-kanikeenkortebroekaan.js)
 * [Internationalization.js](./example:Internationalization.js)
+* [TriggerExampleScript.js](./example:TriggerExampleScript.js)
+
