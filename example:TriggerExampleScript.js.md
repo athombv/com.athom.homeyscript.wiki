@@ -4,7 +4,7 @@
 let HomeyScript = await Homey.apps.getApp({ id: 'com.athom.homeyscript' } );
 // your script name to execute without .js
 let ScriptToRun =  'ExampleScript';
-HomeyScript.ApiPost('script/'+ScriptToRun+'/run',  ['Hello ', 'World ', 'of HomeyScript!']);
+HomeyScript.apiPost('script/'+ScriptToRun+'/run',  ['Hello ', 'World ', 'of HomeyScript!']);
 // At the moment it is not yet possible to trigger scripts with Arguments from teh Flows!
 
 // Second Script: ExampleScript.js
