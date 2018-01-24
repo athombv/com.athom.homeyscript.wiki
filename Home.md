@@ -10,5 +10,6 @@ HomeyScript ships with a few default example scripts. These can be found [here](
 * [Internationalization.js](./example:Internationalization.js)
 * [TriggerExampleScript.js](./example:TriggerExampleScript.js)
 * [useTagsOrTokensinHomeyScript.js](./example:useTagsOrTokensinHomeyScript.js)
+* [getDayOfYear.js](./example:getDayOfYear.js)
 
 
