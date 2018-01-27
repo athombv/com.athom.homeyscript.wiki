@@ -19,8 +19,13 @@ Date.prototype.getDayOfYear = function() {
 
 let dayOfYear = testDay.getDayOfYear();
 console.log(dayOfYear);
+// for HomeyScript Tags/tokens
+await setTagValue(BLVarName, {type: "number", title: BLVarName}, dayOfYear );
+
+// or for for Better Logic, just use What you want! 
 let BLApp = await Homey.apps.getApp({id:"net.i-dev.betterlogic" });
 let result = await BLApp.apiPut("/" + BLVarName + "/" + dayOfYear );
+
 return true;
 ```
 
