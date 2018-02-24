@@ -4,7 +4,7 @@
 or download / copy here https://raw.githubusercontent.com/Dijker/nu.Dijker.UnseenHomeyScripts/master/createNamedZone.js
 
 ```js
-// createNamedZone.js for 1.5.6 bug #2239 - by Geurt Dijker
+//  createNamedZone.js for 1.5.6 bug #2239 - by Geurt Dijker
 /*  Congratiations with your New Homey, it came factory default with Firmware 1.5.6! (mentioned Stabel)
     or maybe you upgraded to FW 1.5.6 while in Experimantal?
     We discovered a Bug after this firmware was shipped to the factory for flashing. 
@@ -25,18 +25,17 @@ or download / copy here https://raw.githubusercontent.com/Dijker/nu.Dijker.Unsee
     Enjoy your Homey time!!!
     Regards The Homey Community! 
 */
-
+// Choose the new Zone Name
+let newZoneName = "My Awesome Zone"
+// Choose your icon from: ["bed","books","default","garden","home","kitchen","living","roof","shower","stairs-down","stairs-up","toilet"]
+let newIconName  =  "garden"; // #@%#@^$&#4 Aaaaahhhhhh.... doesn't work on 1.5.6! Sorry...
+// Sorry, setting correct Icon also broken in 1.5.6 !! 
+// Choose the base zone 
+let BaseZone = 'Home';
+// -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-[ Do NOT modify below this line!! ]-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
 async function main(){
     await listIconNames();
     await listZonesAndIDs();
-    // Choose the new Zone Name
-    let newZoneName = "My Awesome Zone"
-    // Choose your icon from: ["bed","books","default","garden","home","kitchen","living","roof","shower","stairs-down","stairs-up","toilet"]
-    let newIconName  =  "garden"; // #@%#@^$&#4 Aaaaahhhhhh.... doesn't work on 1.5.6! Sorry...
-    // Sorry, setting correct Icon also broken in 1.5.6 !! 
-    // Choose the base zone 
-    let BaseZone = 'Home';
-// -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-[ No need to modify below this line!! ]-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
     let newBaseZoneID = await getBaseZoneID(BaseZone);
     // let newBaseZoneID = '855113f1-f488-4223-b675-2f01270f573e';
     var  newZone  = {};
