@@ -3,6 +3,20 @@
 
 or download / copy here https://raw.githubusercontent.com/Dijker/nu.Dijker.UnseenHomeyScripts/master/createNamedZone.js
 
+> For your info, 
+>
+> this is not a by  Athom provided solution!
+>
+> This is just a workaround and Example how to script. Provided by me, a scriptaholic from the community.
+>
+> If you don't want to script just wait for Athom to release 1.5.7
+>
+> Regards, Geurt Dijker
+ 
+ 
+ 
+ 
+ 
 ```js
 //  createNamedZone.js for 1.5.6 bug #2239 - by Geurt Dijker
 /*  Congratiations with your New Homey, it came factory default with Firmware 1.5.6! (mentioned Stabel)
