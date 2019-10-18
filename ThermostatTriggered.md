@@ -2,7 +2,8 @@ Use a thermostat to control one or more relays that are hooked into radiators to
 
 When you have this script in the HomeyScript, then in flows add two flows per thermostat: One triggered from temperature change, and the other triggered from target temperature change. Both of these can call into this script with the argument of the zone where the thermostat and the radiator relays are located.
 
-`let zoneName = args[0] || 'Kitchen';
+`
+let zoneName = args[0] || 'Kitchen';
 
 let debug = false;
 let hysteresis = 0.5;
@@ -82,4 +83,5 @@ function callForHeatOrCool(heat, radiatorRelays) {
             log("Call for cool from ", thermostat.name, ' to ', radiatorRelay.name);
         }
     });
-}`
+}
+`
